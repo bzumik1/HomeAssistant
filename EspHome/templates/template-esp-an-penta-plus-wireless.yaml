@@ -103,7 +103,7 @@ light:
     # Koriguje minimální jas, čím vyšší hodnota tim menší minimalní jas
     gamma_correct: 1.2
     constant_brightness: true
-    restore_mode: ALWAYS_ON
+    restore_mode: RESTORE_DEFAULT_OFF
 
 button:
   - platform: template
