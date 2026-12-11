@@ -132,9 +132,9 @@ sensor:
         name: 0m - 0.75m energie klid
     g1:
       move_energy:
-        name: 1.5m - 2.25m energie pohyb
+        name: 0.75m - 1.5m energie pohyb
       still_energy:
-        name: 1.5m - 2.25m energie klid
+        name: 0.75m - 1.5m energie klid
     g2:
       move_energy:
         name: 1.5m - 2.25m energie pohyb
